@@ -21,6 +21,8 @@
 
 # Moss Inference
 
+This fork follows [usemoss/moss](https://github.com/usemoss/moss). Start with the [quickstart](#first-response), find worked [recipes](#recipes), or explore the [architecture](#architecture).
+
 Low-latency LLM inference with built-in retrieval for real-time and long-running agents.
 
 [Get project credentials](https://portal.usemoss.dev/auth/sign-up) · [Run the quickstart](#first-response) · [Benchmarks](#benchmarks) · [Use an existing OpenAI client](examples/inference/openai-migration/) · [Pricing](https://docs.moss.dev/docs/inference/pricing)
